@@ -1,2 +1,2 @@
 # steinsvrbude.live
-KI-Filme, Werbespots und digitale Kunst – …the sky is no limit!
+Mein Weg in eine neue Realität - eine virtuelle!
